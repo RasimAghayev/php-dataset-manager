@@ -1,0 +1,29 @@
+﻿# Environment
+.env
+.env.local
+
+# Database
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Composer
+vendor/
+composer.lock
+
+# Docker
+docker-compose.override.yml
